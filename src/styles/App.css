@@ -1,0 +1,114 @@
+/* Country detail page */
+.country-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* Back button */
+.back-btn {
+  display: inline-block;
+  padding: 8px 24px;
+  margin-bottom: 40px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.back-btn:hover {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Two-column layout: flag + info */
+.country-page__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .country-page__layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+/* Flag */
+.country-page__flag {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+/* Country name */
+.country-page__name {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+}
+
+/* Official name */
+.country-page__official {
+  color: #666;
+  margin: 0 0 24px 0;
+  font-style: italic;
+}
+
+/* Two-column detail grid */
+.country-page__details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.country-page__details p {
+  font-size: 0.9rem;
+  margin: 6px 0;
+  color: #444;
+}
+
+.country-page__details p span {
+  font-weight: 600;
+  color: #222;
+}
+
+/* Borders section */
+.country-page__borders p span {
+  font-weight: 600;
+  color: #222;
+}
+
+.border-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Border badge pill */
+.border-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Loading / error status */
+.page-status {
+  padding: 32px;
+  color: #777;
+  font-size: 1rem;
+}
+
+.page-status--error {
+  color: #c0392b;
+}
