@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f4f4f4;
+  --text: #222;
+  --card-bg: #ffffff;
+  --header-bg: #2563eb;
+  --input-border: #ccc;
+}
+
+[data-theme='dark'] {
+  --bg: #1a1a2e;
+  --text: #ffffff;
+  --card-bg: #2a2a3e;
+  --header-bg: #111827;
+  --input-border: #555;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
