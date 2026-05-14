@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
 import Home from './pages/Home'
+import CountryPage from './pages/CountryPage'
 import NotFound from './pages/NotFound'
 import './styles/App.css'
 
@@ -11,8 +12,8 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/country/:name" element={<div>Country Page</div>} />
-          <Route path="/favourites" element={<div>Favourites Page</div>} />
+          <Route path="/country/:code" element={<CountryPage />} />
+          <Route path="/favourites" element={<div style={{ padding: '32px' }}>Favourites — coming in Part 5</div>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
